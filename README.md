@@ -14,11 +14,6 @@
 [![Android](https://img.shields.io/badge/Android-13+_(API_33+)-3DDC84?logo=android&logoColor=white)](https://developer.android.com)
 [![Direct Download](https://img.shields.io/badge/官方直链-免登录高速下载-blue?logo=googlechrome&logoColor=white)](https://lastudio.cc/download?app=eklose)
 
-> 🏷️ **核心搜索关键词**：  
-> **品牌与项目**：Eklose | 翼课校长 | 翼课网 | 翼课学生 | 翼课网学习中心 | ekwing | ekwing_get_answer | LastStudio (lastudio)  
-> **核心功能词**：翼课网答案 | 翼课网考试答案 | 翼课网作业答案 | 翼课答案解析 | 翼课网外挂 | 翼课听力答案 | 英语听说答案  
-> **特性与功能**：实名登录解析 | 学校检索 | 全班成绩排名 | 考试多模块细分 | 答案高清长图导出 | 答案文本复制 | Miuix现代UI
-
 ---
 
 ## 🔒 关于项目闭源
@@ -186,11 +181,5 @@ Eklose 的诞生离不开优秀开源技术与生态的坚实支撑：
 - ⚡ [Eklose 官方极速下载通道](https://lastudio.cc/download?app=eklose)
 - 📱 [Fe (Fuck_ets100) · e听说自动化辅助套件](https://github.com/laststudio/Fuck_ets100)
 - 💻 [Fe Web · 讯飞e听说网页版在线提取平台](https://fe-web.lastudio.cc)
-- 📦 [laststudio/ekwing_get_answer](https://github.com/laststudio/ekwing_get_answer)
-
-**联系与反馈：**
-- 官方发布平台: [LastStudio (lastudio.cc)](https://lastudio.cc)
-- 极速直链下载: [Eklose 官方极速下载通道](https://lastudio.cc/download?app=eklose)
-- GitHub Issues: [问题反馈与建议提交](https://github.com/laststudio/eklose/issues)
 
 祝你学习进步，使用愉快 🎉
